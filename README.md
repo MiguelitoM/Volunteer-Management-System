@@ -26,13 +26,11 @@ Each task includes:
 - automated tests
 - update of delivery reports
 
-Commits follow the **Conventional Commits** standard.
-
 This workflow ensures:
 - continuous validation
 - incremental delivery
-- code quality and collaboration :contentReference[oaicite:2]{index=2}
-
+- code quality and collaboration
+  
 ---
 
 ## Project Structure
